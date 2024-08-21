@@ -2,9 +2,9 @@
 
 ## Contest submission
 ### Logged in users can create, edit and delete contest submissions before the contest closing date.
-### All users can read available contests.
-### All logged in users can submit an entry to public contests. 
-### All logged in users can submit an entry to friend only contests if they are friends with the Host.
+### All users can view open contests that are currently accepting submissions.
+### All logged in users can create and edit submissions for contests. 
+### All logged in users can view the results of their submissions.
 
 ## Contest hosting
 ### Logged in users can create, edit and delete their own contests before any submissions have been sent.
